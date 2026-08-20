@@ -11,6 +11,8 @@ namespace PrimerProyecto2026
         public int Sueldo { get; set; }
         public string Nombres { get; set; }
 
+        public String Nombres2 { get; set; }
+
         public string Apellidos { get; set; }
 
         public string NombresCompletos { get; set; }
